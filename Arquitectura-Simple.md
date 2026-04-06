@@ -7,7 +7,7 @@ Buscamos una tecnología que no excluya a nadie. La arquitectura debe ser **lige
 La estructura se divide en tres capas simplificadas:
 
 ### 1. El Tablón (Frontend)
-* **Tecnología sugerida:** React o Vue.js (PWA - Progressive Web App).
+* **Tecnología sugerida:** React
 * **Por qué:** Queremos que el vecino pueda instalar un acceso directo en su celular sin pasar por la App Store, ahorrando espacio y datos.
 * **Prioridad:** Carga instantánea de imágenes de oficios.
 
