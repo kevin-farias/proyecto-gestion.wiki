@@ -1,0 +1,1 @@
+Bienvenido a la documentación de ConectaBarrio. Esta plataforma está diseñada para conectar a vecinos que buscan trabajo con negocios o personas del mismo barrio que necesitan ayuda, eliminando las barreras de los currículums complejos y las grandes distancias.
