@@ -1,8 +1,8 @@
-# 🛠️ Arquitectura de ConectaBarrio
+#  Arquitectura de ConectaBarrio
 
 Buscamos una tecnología que no excluya a nadie. La arquitectura debe ser **ligera** (para teléfonos viejos) y **rápida** (para consultas al paso).
 
-## 🏗️ El Modelo "Cerca de Casa"
+##  El Modelo "Cerca de Casa"
 
 La estructura se divide en tres capas simplificadas:
 
@@ -23,7 +23,7 @@ La estructura se divide en tres capas simplificadas:
 
 ---
 
-## 🛰️ El Algoritmo de Cercanía
+##  El Algoritmo de Cercanía
 No usamos cálculos complejos de tráfico. Usamos un **Radio de Confianza**:
 1. **Nivel 1:** Misma manzana/cuadra.
 2. **Nivel 2:** Hasta 15 minutos caminando.
